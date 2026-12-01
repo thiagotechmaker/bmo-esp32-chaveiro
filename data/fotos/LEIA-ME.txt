@@ -1,0 +1,8 @@
+Coloque aqui as suas fotos em JPEG (.jpg).
+
+- Tamanho ideal: 320 x 240 (deitada). Fotos maiores são reduzidas 2, 4 ou 8 vezes.
+- Use JPEG comum (baseline), não progressivo.
+- Elas aparecem em ordem alfabética: use nomes como 01_praia.jpg, 02_evento.jpg.
+- Cabe cerca de 1,4 MB no total.
+
+Depois envie para a placa com "Upload Filesystem Image" (pio run -t uploadfs).
