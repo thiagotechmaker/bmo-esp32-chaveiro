@@ -43,7 +43,7 @@ O BMO montado numa [caixa impressa em 3D](#caixa-impressa-em-3d) (o arquivo est�
   <img src="docs/caixa-3d.png" width="640" alt="Prévia das peças do STL: a frente com os botões em relevo, o corpo com BMO na lateral e quatro peças pequenas de canto">
 </p>
 
-### [⬇️ Baixar o STL](https://github.com/thiagotechmaker/bmo-esp32-chaveiro/raw/main/3d/bmo-chaveiro.stl)
+### [Baixar o STL](https://github.com/thiagotechmaker/bmo-esp32-chaveiro/raw/main/3d/bmo-chaveiro.stl)
 
 Também dá para [girar o modelo em 3D aqui no GitHub](3d/bmo-chaveiro.stl) antes de baixar.
 
