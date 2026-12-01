@@ -8,11 +8,11 @@ Um BMO de **Hora de Aventura** do tamanho de um chaveiro: uma telinha de 2,4" co
   <img src="docs/bmo.gif" width="280" alt="BMO ligado: rosto animado, relógio, toque na tela e o menu abrindo">
 </p>
 
-O BMO montado numa caixa impressa em 3D:
+O BMO montado numa [caixa impressa em 3D](#caixa-impressa-em-3d) (o arquivo está aqui para baixar):
 
 | Relógio | Lateral | Menu | USB-C |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/frente-relogio.jpg" width="180" alt="Frente do BMO mostrando o relógio"> | <img src="docs/lateral.jpg" width="180" alt="Lateral da caixa com BMO escrito"> | <img src="docs/menu.jpg" width="180" alt="Menu na tela do BMO"> | <img src="docs/usb-c.jpg" width="180" alt="Entrada USB-C na parte de baixo"> |
+| <img src="docs/frente-relogio.jpg" width="180" alt="Frente do BMO mostrando o relógio"> | <img src="docs/lateral.jpg" width="180" alt="Lateral da caixa com BMO escrito"> | <img src="docs/menu.jpg" width="180" alt="Menu na tela do BMO"> | <img src="docs/usb-c.jpg" width="180" alt="Entrada USB-C no topo, ao lado da argola"> |
 
 ## O que ele faz
 
@@ -35,6 +35,26 @@ O BMO montado numa caixa impressa em 3D:
 | Módulo carregador TP4056 com proteção | |
 | Regulador 3,3 V de baixa queda (HT7333, MCP1700, ME6211) ou boost 5 V | Veja "Alimentação" |
 | Chave liga/desliga | |
+| Caixa impressa em 3D | [Veja abaixo](#caixa-impressa-em-3d) |
+
+## Caixa impressa em 3D
+
+<p align="center">
+  <img src="docs/caixa-3d.png" width="640" alt="Prévia das peças do STL: a frente com os botões em relevo, o corpo com BMO na lateral e quatro peças pequenas de canto">
+</p>
+
+### [⬇️ Baixar o STL](https://github.com/thiagotechmaker/bmo-esp32-chaveiro/raw/main/3d/bmo-chaveiro.stl)
+
+Também dá para [girar o modelo em 3D aqui no GitHub](3d/bmo-chaveiro.stl) antes de baixar.
+
+| Peça | Medidas (mm) | Detalhes |
+|---|---|---|
+| Frente | 85 x 110 x 4 | Janela da tela e botões em relevo |
+| Corpo | 90,2 x 114,7 x 42,5 | Argola do chaveiro, nome BMO e furos nas laterais, abertura do USB-C e um recorte retangular no topo |
+| 4 peças pequenas | 4,7 x 4,7 x 3 cada | Peças de canto |
+
+- As medidas estão em milímetros.
+- **Todas as peças vêm no mesmo arquivo, lado a lado.** O conjunto tem 272 mm de largura, maior que a mesa de muitas impressoras. No fatiador, use **Dividir em objetos** (*Split to objects*) e organize as peças em quantas mesas precisar.
 
 ## Ligações
 

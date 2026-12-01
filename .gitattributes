@@ -1,0 +1,2 @@
+# arquivos que o Git não deve converter
+*.stl binary
