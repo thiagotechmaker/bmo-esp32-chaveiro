@@ -4,6 +4,16 @@ Um BMO de **Hora de Aventura** do tamanho de um chaveiro: uma telinha de 2,4" co
 
 > Projeto de fã, sem relação oficial com Hora de Aventura ou Cartoon Network.
 
+<p align="center">
+  <img src="docs/bmo.gif" width="280" alt="BMO ligado: rosto animado, relógio, toque na tela e o menu abrindo">
+</p>
+
+O BMO montado numa caixa impressa em 3D:
+
+| Relógio | Lateral | Menu | USB-C |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/frente-relogio.jpg" width="180" alt="Frente do BMO mostrando o relógio"> | <img src="docs/lateral.jpg" width="180" alt="Lateral da caixa com BMO escrito"> | <img src="docs/menu.jpg" width="180" alt="Menu na tela do BMO"> | <img src="docs/usb-c.jpg" width="180" alt="Entrada USB-C na parte de baixo"> |
+
 ## O que ele faz
 
 - **Rosto animado sem piscar a tela:** pisca, olha em volta, respira e fala. As caras se transformam uma na outra com uma animação.
